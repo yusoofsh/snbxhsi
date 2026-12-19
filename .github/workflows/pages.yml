@@ -26,6 +26,7 @@ jobs:
       - name: Checkout full history (incl. tags)
         uses: actions/checkout@v4
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Prepare public folder from all tag commits

@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "excessive-permissions",
+      "fingerprint": "94274adf90c90410",
+      "context": "b2eb90137aad8e7c",
+      "occurrence": 0,
+      "message": "\"pages: write\" is set at the workflow level: it lets the job deploy GitHub Pages, and a job added later inherits it silently. set \"permissions: {}\" at the workflow level and grant \"pages: write\" on the job"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "excessive-permissions",
+      "fingerprint": "4dbd10a151d37aad",
+      "context": "064f116350264814",
+      "occurrence": 0,
+      "message": "\"id-token: write\" is set at the workflow level: it lets the job request OIDC tokens to authenticate to cloud providers and package registries, and a job added later inherits it silently. set \"permissions: {}\" at the workflow level and grant \"id-token: write\" on the job"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "concurrency-cancels-release",
+      "fingerprint": "7ddb56a4f0d3f261",
+      "context": "d6407fb74737eee6",
+      "occurrence": 0,
+      "message": "\"cancel-in-progress\" is enabled here (job \"build-and-deploy\" uses the environment \"github-pages\" and the workflow runs for pushes of tags), so a new run cancels a release or deployment which is still running and can leave it half done. set \"cancel-in-progress: false\" (or remove it) to let the running one finish first. keep the group per ref or tag so that unrelated releases do not wait for each other, and add \"queue: max\" when no release may be skipped (otherwise a newer pending run replaces an older pending one)"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "missing-timeout",
+      "fingerprint": "d5c891e6ebb08ef7",
+      "context": "964ae37eb8f6c63c",
+      "occurrence": 0,
+      "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "unpinned-uses",
+      "fingerprint": "62c9e61c3336428c",
+      "context": "a4056af55e173b6c",
+      "occurrence": 0,
+      "message": "action \"actions/checkout@v4\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "unpinned-uses",
+      "fingerprint": "82b776bdea1329b0",
+      "context": "02c20d6ea31cc26b",
+      "occurrence": 0,
+      "message": "action \"actions/configure-pages@v5\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "unpinned-uses",
+      "fingerprint": "d226cadc2e5e6940",
+      "context": "b4af9c105e0911a1",
+      "occurrence": 0,
+      "message": "action \"actions/upload-pages-artifact@v3\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+    },
+    {
+      "file": ".github/workflows/pages.yml",
+      "rule": "unpinned-uses",
+      "fingerprint": "3101b4457dd6547c",
+      "context": "e11ac7fca0ffd5e6",
+      "occurrence": 0,
+      "message": "action \"actions/deploy-pages@v4\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+    }
+  ]
+}
