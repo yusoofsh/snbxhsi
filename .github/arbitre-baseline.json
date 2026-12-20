@@ -32,38 +32,6 @@
       "context": "964ae37eb8f6c63c",
       "occurrence": 0,
       "message": "\"timeout-minutes\" is not set at this job. Set it to avoid wasting runner minutes when the job hangs. Set \"default-minutes\" in the \"missing-timeout\" rule options of the configuration to turn on the --fix fix"
-    },
-    {
-      "file": ".github/workflows/pages.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "28d01e87f8814789",
-      "context": "d9fb1e778c909a30",
-      "occurrence": 0,
-      "message": "action \"actions/checkout@v7\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/pages.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "f3b381a0c117ed26",
-      "context": "c3779122a5b5a2ca",
-      "occurrence": 0,
-      "message": "action \"actions/configure-pages@v6\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/pages.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "09e463cc98f51e33",
-      "context": "07b8225f37a5576b",
-      "occurrence": 0,
-      "message": "action \"actions/upload-pages-artifact@v4\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
-    },
-    {
-      "file": ".github/workflows/pages.yml",
-      "rule": "unpinned-uses",
-      "fingerprint": "3ff638614c5d1ab8",
-      "context": "d5ce407554d42574",
-      "occurrence": 0,
-      "message": "action \"actions/deploy-pages@v5\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
     }
   ]
 }
