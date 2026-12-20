@@ -2,9 +2,11 @@ import type SearchParams from "@/lib/types/search-params";
 import Main from "@/lib/components/main";
 import Header from "@/lib/components/header";
 
-export default function Home({
-  searchParams: { sort },
-}: Readonly<{ searchParams: SearchParams }>) {
+export default async function Home({
+  searchParams,
+}: Readonly<{ searchParams: Promise<SearchParams> }>) {
+  const { sort } = await searchParams;
+
   return (
     <>
       <Header />

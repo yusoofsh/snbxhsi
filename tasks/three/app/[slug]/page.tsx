@@ -1,7 +1,9 @@
 import ArticleDetail from "@/lib/components/article-detail";
 
-export default function Page({
-  params: { slug },
-}: Readonly<{ params: { slug: string } }>) {
+export default async function Page({
+  params,
+}: Readonly<{ params: Promise<{ slug: string }> }>) {
+  const { slug } = await params;
+
   return <ArticleDetail slug={slug} />;
 }
