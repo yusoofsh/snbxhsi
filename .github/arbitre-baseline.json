@@ -36,34 +36,34 @@
     {
       "file": ".github/workflows/pages.yml",
       "rule": "unpinned-uses",
-      "fingerprint": "62c9e61c3336428c",
-      "context": "a4056af55e173b6c",
+      "fingerprint": "28d01e87f8814789",
+      "context": "d9fb1e778c909a30",
       "occurrence": 0,
-      "message": "action \"actions/checkout@v4\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+      "message": "action \"actions/checkout@v7\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
     },
     {
       "file": ".github/workflows/pages.yml",
       "rule": "unpinned-uses",
-      "fingerprint": "82b776bdea1329b0",
-      "context": "02c20d6ea31cc26b",
+      "fingerprint": "f3b381a0c117ed26",
+      "context": "c3779122a5b5a2ca",
       "occurrence": 0,
-      "message": "action \"actions/configure-pages@v5\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+      "message": "action \"actions/configure-pages@v6\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
     },
     {
       "file": ".github/workflows/pages.yml",
       "rule": "unpinned-uses",
-      "fingerprint": "d226cadc2e5e6940",
-      "context": "b4af9c105e0911a1",
+      "fingerprint": "09e463cc98f51e33",
+      "context": "07b8225f37a5576b",
       "occurrence": 0,
-      "message": "action \"actions/upload-pages-artifact@v3\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+      "message": "action \"actions/upload-pages-artifact@v4\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
     },
     {
       "file": ".github/workflows/pages.yml",
       "rule": "unpinned-uses",
-      "fingerprint": "3101b4457dd6547c",
-      "context": "e11ac7fca0ffd5e6",
+      "fingerprint": "3ff638614c5d1ab8",
+      "context": "d5ce407554d42574",
       "occurrence": 0,
-      "message": "action \"actions/deploy-pages@v4\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
+      "message": "action \"actions/deploy-pages@v5\" must be pinned to a full-length commit SHA like \"{owner}/{repo}@{sha}\" because the \"unpinned-uses\" rule is enabled"
     }
   ]
 }
