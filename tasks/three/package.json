@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "babel-plugin-react-compiler": "^0.0.0-experimental-938cd9a-20240601",
-    "next": "16.5.1",
+    "next": "16.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "swr": "^2.2.5"
@@ -24,7 +24,7 @@
     "eslint-config-next": "15.0.0-rc.0",
     "eslint-config-prettier": "^9.1.0",
     "postcss": "^8",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^5"
   }
